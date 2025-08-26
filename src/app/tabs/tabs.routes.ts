@@ -1,5 +1,8 @@
 import { Routes } from '@angular/router';
 import { TabsPage } from './tabs.page';
+import { BudgetTipsComponent } from '../budget-tips/budget-tips.component';
+import { LuxuriousComponent } from '../luxurious/luxurious.component';
+import { TicketsComponent } from '../tickets/tickets.component';
 
 export const routes: Routes = [
   {
@@ -8,18 +11,31 @@ export const routes: Routes = [
     children: [
       {
         path: 'tab1',
+        // component: BudgetTipsComponent
         loadComponent: () =>
-          import('../tab1/tab1.page').then((m) => m.Tab1Page),
+          import('../pages/tips/tips.page').then((m) => m.TipsPage),
       },
       {
         path: 'tab2',
         loadComponent: () =>
-          import('../tab2/tab2.page').then((m) => m.Tab2Page),
+          import('../pages/luxury/luxury.page').then((m) => m.LuxuryPage),
       },
       {
         path: 'tab3',
         loadComponent: () =>
-          import('../tab3/tab3.page').then((m) => m.Tab3Page),
+          import('../pages/tickets/tickets.page').then((m) => m.TicketsPage),
+      },
+      {
+        path: 'budget-tips',
+        component: BudgetTipsComponent
+      },
+      {
+        path: 'luxurious',
+        component: LuxuriousComponent
+      },
+      {
+        path: 'tickets',
+        component: TicketsComponent
       },
       {
         path: '',
