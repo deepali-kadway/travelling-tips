@@ -1,0 +1,7 @@
+{
+  "name": "travelling-tips",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
